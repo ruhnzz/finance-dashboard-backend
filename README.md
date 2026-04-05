@@ -3,6 +3,10 @@
 A production-ready REST API for a finance dashboard system with role-based access control, built with **Node.js**, **Express**, and **MongoDB** (MERN stack backend).
 
 ---
+## 🔗 Links
+- **API Documentation:** https://documenter.getpostman.com/view/40020896/2sBXiqDTjC
+- **GitHub Repository:** https://github.com/ruhnzz/finance-dashboard-backend.git
+-----
 
 ## Table of Contents
 
@@ -106,7 +110,7 @@ This creates 3 demo users and 60 sample financial records.
 ### 4. Start the server
 
 ```bash
-# Development (with auto-reload)
+# Development (with auto-reload by nodemon)
 npm run dev
 
 # Production
